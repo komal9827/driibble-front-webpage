@@ -1,0 +1,320 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}  
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+#page1{
+    height: 100%;
+    width: 100%;
+    /*background-color: whitesmoke;*/
+
+}
+
+#nav{
+    height: 120px;
+    width: 100%;
+    /*background-color: blue;*/
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+}
+
+#nav-part1{
+    width: 30%;
+    /*background-color: yellow;*/
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#nav-part1 h4{
+    font-size: 16px;
+    font-weight: 500;
+}
+    
+
+#nav-part2{
+    width: 30%;
+    /*background-color: yellow;*/
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    
+}
+
+#nav img{
+    height: 70px;
+    justify-content: center;
+}
+
+#nav-part2 button{
+    padding: 15px 22px;
+    font-weight: 600;
+    border: none;
+    background-color: black;
+    color: white;
+    border-radius: 50px;
+    font-size: 17px;
+    margin: 0 10px;
+}
+
+#nav-part2 button:nth-child(1){
+    background-color: transparent;
+    color: black;
+}
+
+#content{
+    height: calc(100% - 120px);
+    width: 100%;
+    /*background-color: pink;*/
+    padding-top: 80px;
+}
+
+#content h3{
+    background-color: rgb(243, 190, 243);
+    padding: 8px 12px;
+    border-radius: 50px;
+    width: fit-content;
+    position: relative;
+    left: 50%;
+    transform: translate(-50%);
+    font-size: 15px;
+    line-height: 1.2;
+}
+
+#content h1{
+    text-align: center;
+    font-size: 60px;
+    margin: 22px 0 ;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 200;
+    line-height: 60px;
+}
+
+#content h4{
+    font-size: 20px;
+    text-align: center;
+    font-weight: 500px;
+}
+
+#content button{
+    padding: 10px 20px;
+    font-weight: 600;
+    border: none;
+    background-color: black;
+    color: white;
+    border-radius: 50px;
+    font-size: 15px;
+    margin: 30px 0;
+    position: relative;
+    left: 50%;
+    transform: translate(-50%);
+}
+
+#bottom{
+    height: 400px;
+    width: 100%;
+    /*background-color: red;*/
+    padding: 5px;
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 30px;
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
+#bottom::-webkit-scrollbar{
+    display: none;
+}
+
+
+
+@keyframes moveHorizontally {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(100%);
+    }
+}
+
+.elem {
+    position: relative;
+
+    flex-shrink: 0;
+    height: 100%;
+    width: 250px;
+    background-color: white;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.elem img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    
+}
+
+.elem .text-bottom{
+    height: 40%;
+    width: 100%;
+    bottom: 0;
+    padding: 50px;
+    position: absolute;
+    background-color: transparent;
+}
+
+.text-bottom h4{
+    color: black;
+    font-size: 20px;
+    font-weight: 200;
+    font-family: 'Times New Roman', Times, serif;
+}
+   
+
+.elem .text-bottom2{
+    height: 40%;
+    width: 100%;
+    bottom: 0;
+    padding: 50px;
+    position: absolute;
+    background-color: transparent;
+}
+
+.text-bottom2 h4{
+    color: black;
+    font-size: 20px;
+    font-weight: 200;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.elem .text-bottom3{
+    height: 40%;
+    width: 100%;
+    bottom: 0;
+    padding: 50px;
+    position: absolute;
+    background-color: transparent;
+}
+
+.text-bottom3 h4{
+    color: white;
+    font-size: 20px;
+    font-weight: 200;
+    font-family: 'Times New Roman', Times, serif;
+}
+   
+.elem .text-bottom4{
+    height: 40%;
+    width: 100%;
+    bottom: 0;
+    padding: 50px;
+    position: absolute;
+    background-color: transparent;
+}
+
+.text-bottom4 h4{
+    color: white;
+    font-size: 20px;
+    font-weight: 200;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.elem .text-bottom5{
+    height: 40%;
+    width: 100%;
+    bottom: 0;
+    padding: 50px;
+    position: absolute;
+    background-color: transparent;
+}
+
+.text-bottom5 h4{
+    color: white;
+    font-size: 20px;
+    font-weight: 200;
+
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.elem .text-bottom6{
+    height: 40%;
+    width: 100%;
+    bottom: 0;
+    padding: 50px;
+    position: absolute;
+    background-color: transparent;
+}
+
+.text-bottom6 h4{
+    color: white;
+    font-size: 20px;
+    font-weight: 200;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.elem .text-bottom7{
+    height: 40%;
+    width: 100%;
+    bottom: 0;
+    padding: 50px;
+    position: absolute;
+    background-color: transparent;
+}
+
+.text-bottom7 h4{
+    color: white;
+    font-size: 20px;
+    font-weight: 200;
+    font-family: 'Times New Roman', Times, serif;
+}
+.elem .text-bottom8{
+    height: 40%;
+    width: 100%;
+    bottom: 0;
+    padding: 50px;
+    position: absolute;
+    background-color: transparent;
+}
+
+.text-bottom8 h4{
+    color: white;
+    font-size: 1px;
+    font-weight: 200;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+
+.elem .text-bottom9{
+    height: 40%;
+    width: 100%;
+    bottom: 0;
+    padding: 50px;
+    position: absolute;
+    background-color: transparent;
+}
+
+.text-bottom9 h4{
+    color: white;
+    font-size: 20px;
+    font-weight: 200;
+    font-family: 'Times New Roman', Times, serif;
+}
